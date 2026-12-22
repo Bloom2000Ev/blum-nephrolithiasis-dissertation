@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bloom2000ev.github.io/blum-nephrolithiasis-dissertation/sitemap.xml
